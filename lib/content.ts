@@ -68,7 +68,7 @@ export const practiceAreas: PracticeArea[] = [
   },
   {
     icon: "shield",
-    name: "Fiscal y Amparos SAT",
+    name: "Derecho Fiscal",
     description:
       "Defensa ante el SAT, recursos de revocación y amparos fiscales.",
     tags: ["Amparos", "Recursos SAT", "Aclaraciones"],
